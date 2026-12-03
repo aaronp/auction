@@ -1,6 +1,6 @@
 # Village auctions: working prototype
 
-A clickable prototype of the village auction running against a **typed API with an in-memory
+A [clickable prototype](https://aaronp.github.io/auction/) of the village auction running against a **typed API with an in-memory
 implementation**. The API is built to be swapped for the mychain.dev Digital Settlement service.
 
 ```bash
